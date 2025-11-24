@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard Rekap Pembelajaran Harian",
+  "description": "Aplikasi dashboard rekap pembelajaran Harian kelas interaktif dengan integrasi AI untuk guru dan siswa. Fitur manajemen jadwal, nilai, dan profil sekolah.",
+  "requestFramePermissions": []
+}
